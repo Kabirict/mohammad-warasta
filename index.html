@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153f91">
+  <meta name="description" content="Professional profile of Mohammad Joma Warasta, Azure AI Engineer.">
+  <title>Mohammad Joma Warasta | Professional Profile</title>
+  <style>
+    :root{--navy:#102d63;--blue:#2459b8;--gold:#c9a443;--ink:#17243a;--muted:#65738a;--paper:#f5f7fb}
+    *{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+    .hero{background:linear-gradient(135deg,#102d63,#2860c4);color:white;padding:54px 20px 82px;text-align:center;border-bottom:5px solid var(--gold)}
+    .wrap{max-width:980px;margin:auto;padding:0 20px}
+    .avatar{width:132px;height:132px;object-fit:cover;border:5px solid #fff;border-radius:50%;box-shadow:0 8px 28px #071a4438}
+    h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:18px 0 6px}
+    .role{font-size:18px;color:#e8efff;margin:0}
+    .org{display:inline-block;margin-top:12px;padding:5px 13px;border:1px solid #ffffff80;border-radius:30px;font-size:13px}
+    main{margin-top:-42px;padding-bottom:48px}
+    .card{background:white;border:1px solid #e3e8f1;border-radius:18px;padding:26px;margin:18px 0;box-shadow:0 12px 35px #17335d0c}
+    h2{font-size:20px;margin:0 0 16px;color:var(--navy)}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .field{padding:12px 14px;background:#f7f9fd;border-radius:12px;min-width:0}
+    .label{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.07em;margin-bottom:4px}
+    .value{font-weight:600;overflow-wrap:anywhere}
+    a{color:var(--blue)} .cert{width:100%;height:auto;border-radius:10px;border:1px solid #e4e8ef}
+    .note{font-size:13px;color:#5d6472;background:#fff9e9;border-left:4px solid var(--gold);padding:12px 14px;border-radius:8px;margin-top:14px}
+    .qrrow{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+    #qrcode{background:white;padding:12px;border:1px solid #e5e9f0;border-radius:12px;min-width:148px;min-height:148px;display:grid;place-items:center}
+    #qrcode img,#qrcode canvas{max-width:100%;height:auto}
+    button{border:0;border-radius:10px;background:var(--blue);color:#fff;padding:11px 16px;font-weight:650;cursor:pointer;margin:8px 8px 0 0}
+    button.secondary{background:#eaf0fb;color:var(--navy)}
+    footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 20px 32px}
+    @media(max-width:620px){.grid{grid-template-columns:1fr}.card{padding:20px}.hero{padding-top:40px}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <img class="avatar" src="assets/profile-photo.jpg" alt="Portrait from the supplied certificate">
+      <h1>Mohammad Joma Warasta</h1>
+      <p class="role">Azure AI Engineer</p>
+      <span class="org">Professional Profile · Netherlands</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="card">
+      <h2>Profile Details</h2>
+      <div class="grid">
+        <div class="field"><span class="label">Full name</span><span class="value">Mohammad Joma Warasta</span></div>
+        <div class="field"><span class="label">Date of birth</span><span class="value">13 April 1964</span></div>
+        <div class="field"><span class="label">Position</span><span class="value">Azure AI Engineer</span></div>
+        <div class="field"><span class="label">Organization</span><span class="value">Microsoft</span></div>
+        <div class="field"><span class="label">Location</span><span class="value">Netherlands</span></div>
+        <div class="field"><span class="label">Website</span><span class="value"><a href="https://kabirict.com" target="_blank" rel="noopener">kabirict.com</a></span></div>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Certificate</h2>
+      <img class="cert" src="assets/mcse-certificate.jpg" alt="Microsoft Certified Systems Engineer certificate supplied by the profile owner">
+      <div class="grid" style="margin-top:14px">
+        <div class="field"><span class="label">Certification</span><span class="value">Microsoft Certified Systems Engineer (MCSE)</span></div>
+        <div class="field"><span class="label">Certificate number</span><span class="value">1529512</span></div>
+        <div class="field"><span class="label">Date of achievement</span><span class="value">13 April 1992</span></div>
+        <div class="field"><span class="label">Valid through (as printed)</span><span class="value">13 April 1997</span></div>
+      </div>
+      <p class="note">Historical certificate shown as provided. The document states that its validity ended on 13 April 1997; this page does not represent it as a currently active certification or independently verify its authenticity.</p>
+    </section>
+    <section class="card">
+      <h2>Share This Profile</h2>
+      <div class="qrrow">
+        <div id="qrcode" aria-label="QR code for this profile">QR code will appear here when the page is online.</div>
+        <div>
+          <p>Scan the QR code to open this profile, or share the page link.</p>
+          <button onclick="downloadQR()">Download QR Code</button>
+          <button class="secondary" onclick="shareProfile()">Share Profile</button>
+          <p id="pageurl" style="font-size:13px;overflow-wrap:anywhere;color:#65738a"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>Personal profile of Mohammad Joma Warasta</footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script>
+    const profileUrl = window.location.href;
+    document.getElementById('pageurl').textContent = profileUrl;
+    const qrBox = document.getElementById('qrcode');
+    if (window.QRCode && /^https?:/.test(profileUrl)) {
+      qrBox.innerHTML = '';
+      new QRCode(qrBox, {text: profileUrl, width: 150, height: 150, colorDark: '#102d63', colorLight: '#ffffff', correctLevel: QRCode.CorrectLevel.H});
+    } else {
+      qrBox.textContent = 'QR code is generated automatically after publishing this page online.';
+    }
+    function downloadQR(){
+      const canvas = qrBox.querySelector('canvas');
+      const image = qrBox.querySelector('img');
+      const url = canvas ? canvas.toDataURL('image/png') : (image ? image.src : null);
+      if(!url){ alert('Publish the page online first, then download the QR code.'); return; }
+      const a = document.createElement('a'); a.href = url; a.download = 'mohammad-joma-warasta-qr.png'; a.click();
+    }
+    async function shareProfile(){
+      if(navigator.share){ try{ await navigator.share({title:document.title,url:profileUrl}); }catch(e){} }
+      else if(navigator.clipboard){ await navigator.clipboard.writeText(profileUrl); alert('Profile link copied.'); }
+      else { prompt('Copy your profile link:', profileUrl); }
+    }
+  </script>
+</body>
+</html>
